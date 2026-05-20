@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🌱 Crop Disease Detection with Diffusion Augmentation & YOLO
 
 > 使用 Stable Diffusion 生成不均衡类别样本，对比不同 YOLO 版本在农作物病害目标检测上的效果。
@@ -182,3 +183,6 @@ streamlit run app/app.py
 ---
 
 *Made with PyTorch, Ultralytics YOLO & Hugging Face Diffusers*
+=======
+# GroupWork
+>>>>>>> 04870e384e3d14572a91373a397d6d0f346f91ef
